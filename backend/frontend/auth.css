@@ -1,0 +1,57 @@
+body{
+    background:#202123;
+    color:white;
+    font-family:Arial,sans-serif;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    height:100vh;
+}
+
+.auth-container{
+
+    width:350px;
+
+    display:flex;
+    flex-direction:column;
+
+    gap:15px;
+}
+
+.auth-container h1{
+    text-align:center;
+}
+
+.auth-container h2{
+    text-align:center;
+}
+
+input{
+
+    padding:12px;
+
+    border:none;
+
+    border-radius:8px;
+}
+
+button{
+
+    padding:12px;
+
+    background:#10a37f;
+
+    color:white;
+
+    border:none;
+
+    border-radius:8px;
+
+    cursor:pointer;
+}
+
+a{
+    color:#10a37f;
+}

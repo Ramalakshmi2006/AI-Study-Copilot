@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Study Copilot</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- Sidebar -->
+    <div class="sidebar" id="sidebar">
+
+    <div class="sidebar-header">
+        <h2>📚 AI Study Copilot</h2>
+    </div>
+
+<button
+class="new-chat"
+onclick="newChat()"
+>
+    + New Chat
+</button>
+
+<div class="chat-history-section">
+
+    <h4>Chat History</h4>
+
+    <div id="chat-history-list">
+
+        <div class="history-empty">
+            No Chats Yet
+        </div>
+
+    </div>
+
+</div>
+
+<div class="pdf-list">
+
+        <h4>Documents</h4>
+
+        <div id="pdf-list-container">
+
+            <div class="pdf-item">
+                📄 No PDFs Uploaded
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="tools">
+
+        <h4>Study Tools</h4>
+
+        <div
+            class="tool-item"
+            onclick="generateNotes()"
+        >
+            📝 Notes
+        </div>
+            <div
+        class="tool-item"
+        onclick="generateFlashcards()"
+    >
+        🧠 Flashcards
+    </div>
+        <div
+            class="tool-item"
+            onclick="generateQuiz()"
+        >
+            ❓ Quiz Generator
+        </div>
+        <div
+            class="tool-item"
+            onclick="generateSummary()"
+        >
+            📚 Summary
+        </div>
+
+    </div>
+
+    <!-- USER PROFILE -->
+    <div class="user-profile">
+
+        <div class="avatar">
+            👤
+        </div>
+
+        <div class="user-info">
+            <p id="username-display">User</p>
+        </div>
+
+        <button
+            class="logout-btn"
+            onclick="logout()"
+        >
+            🚪
+        </button>
+
+    </div>
+
+</div>
+
+    <!-- Main -->
+    <div class="main">
+
+        <div class="top-bar">
+
+            <button id="toggleBtn">
+                ☰
+            </button>
+
+        </div>
+
+        <div class="chat-container">
+
+            <div id="chat-box" class="chat-box">
+
+                <div class="welcome">
+
+                    <h1>What's on your mind today?</h1>
+
+                    <p>
+                        Upload a PDF and start learning smarter.
+                    </p>
+
+                </div>
+
+            <div id="quiz-container"></div>
+
+        </div>
+
+        </div>
+
+        <div class="input-container">
+
+            <input
+                type="file"
+                id="pdfFile"
+                hidden
+                accept=".pdf"
+                onchange="uploadPDF()"
+            >
+
+            <button
+                class="upload-btn"
+                onclick="document.getElementById('pdfFile').click()"
+            >
+                +
+            </button>
+
+            <textarea
+                id="question"
+                placeholder="Message AI Study Assistant..."
+            ></textarea>
+
+            <button
+                class="send-btn"
+                onclick="sendMessage()"
+            >
+                ↑
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
